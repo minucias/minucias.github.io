@@ -1,0 +1,102 @@
+{
+  "artworks": [
+    {
+      "id": 1,
+      "title": "MINÚCIAS#1",
+      "imageUrl": "/images/minucia1.png",
+      "description": "O tecido da parede se revela em duas almas: um amarelo vibrante, como a alegria de um sol de verão, cede espaço a um tom pastel, pêssego, um sussurro de inocência. Degraus imperfeitos, pintados pela mão humana, marcam a transição entre esses mundos, cada linha um limite, cada mancha uma história.\nA textura granular da superfície, ora oculta, ora exposta, respira sob uma luz uniforme, que tece a narrativa de uma metamorfose singela e profunda.",
+      "audioDescriptionUrl": "https://soundcloud.com/projetominucias/minucias1-audiodescricao",
+      "fonogramaSensorialUrl": "https://soundcloud.com/projetominucias/minucias1-fonograma-sensorial"
+    },
+    {
+      "id": 2,
+      "title": "MINÚCIAS#2",
+      "imageUrl": "/images/minucia2.png",
+      "description": "O plano de fundo irradia um amarelo limão vibrante, como um sol interior. Nele, a silhueta difusa de um poste se projeta em um verde profundo, criando um portal sombrio à direita. Fios de luz esmaecida emergem dessa sombra, cortando o éter amarelo em ângulos sutis.\nA textura granulada e o foco suave conferem à cena uma atmosfera quase etérea, um convite à introspecção em sua dança de luz e sombra.",
+      "audioDescriptionUrl": "https://soundcloud.com/projetominucias/minucias2-audiodescricao",
+      "fonogramaSensorialUrl": "https://soundcloud.com/projetominucias/minucias2-fonograma-sensorial"
+    },
+    {
+      "id": 3,
+      "title": "MINÚCIAS#3",
+      "imageUrl": "/images/minucia3.png",
+      "description": "Um campo de água-marinha se estende, etéreo e sereno. Sobre ele, a tempestade de um azul mais profundo se abate em pinceladas bruscas, revelando a fúria e o caos. A tinta se arrasta, em camadas irregulares, por vezes deixando frestas de luz que permitem ao fundo translúcido respirar.\nA textura granulada e a sobreposição de tons criam um movimento sutil e uma tensão entre a calma subjacente e o turbilhão que se instala no centro.",
+      "audioDescriptionUrl": "https://soundcloud.com/projetominucias/minucias3-audiodescricao",
+      "fonogramaSensorialUrl": "https://soundcloud.com/projetominucias/minucias3-fonograma-sensorial"
+    },
+    {
+      "id": 4,
+      "title": "MINÚCIAS#4",
+      "imageUrl": "/images/minucia4.png",
+      "description": "Na vasta tela em off-white, um rubro denso e profundo emerge, tal qual uma ferida aberta ou um símbolo arcaico. A tinta, aplicada com uma força quase visceral, forma uma cruz disforme ou um \"L\" invertido, expandindo-se agressivamente pela direita.\nAs bordas são cruas e texturizadas, revelando o atrito. Contrastes de luminosidade e a granulação acentuada intensificam a dramaticidade da cena.",
+      "audioDescriptionUrl": "https://soundcloud.com/projetominucias/minucias4-audiodescricao",
+      "fonogramaSensorialUrl": "https://soundcloud.com/projetominucias/minucias4-fonograma-sensorial"
+    },
+    {
+      "id": 5,
+      "title": "MINÚCIAS#5",
+      "imageUrl": "/images/minucia5.png",
+      "description": "Em um vasto campo de vermelho saturado, um grito em forma de triângulo irrompe no canto inferior esquerdo. A cor vibrante, um amarelo-limão, parece perfurar a superfície monolítica, com bordas irregulares e um toque de textura que se rebela contra a lisura do todo.\nA composição minimalista, quase uma ferida de luz na tela, evoca uma tensão entre o silêncio do grande espaço vermelho e a súbita e energética presença amarela.",
+      "audioDescriptionUrl": "https://soundcloud.com/projetominucias/minucias5-audiodescricao",
+      "fonogramaSensorialUrl": "https://soundcloud.com/projetominucias/minucias5-fonograma-sensorial"
+    },
+    {
+      "id": 6,
+      "title": "MINÚCIAS#6",
+      "imageUrl": "/images/minucia6.png",
+      "description": "Sobre um campo azul-claro, texturizado como um pergaminho antigo, a pele da superfície se desprende. Formas irregulares em vermelho vibrante, salpicadas de branco e marrom-escuro, revelam uma ferida aberta ou erosão.\nAs bordas são cruas e fragmentadas, com texturas que lembram terra e sangue seco. Uma narrativa de decadência e revelação se desenha.",
+      "audioDescriptionUrl": "https://soundcloud.com/projetominucias/minucias6-audiodescricao",
+      "fonogramaSensorialUrl": "https://soundcloud.com/projetominucias/minucias6-fonograma-sensorial"
+    },
+    {
+      "id": 7,
+      "title": "MINÚCIAS#7",
+      "imageUrl": "/images/minucia7.png",
+      "description": "Num vasto céu de azul-petróleo, um sol amarelo irradia no canto superior direito, pintando a memória de um dia claro. No coração dessa imensidão, uma pipa laranja dança, leve e nostálgica, com suas caudas esvoaçantes, evocando a simplicidade da infância.\nA textura suave e o foco gentil convidam a um mergulho em um passado feliz, onde a liberdade do voo se entrelaça com a beleza de um momento eterno.",
+      "audioDescriptionUrl": "https://soundcloud.com/projetominucias/minucias7-audiodescricao",
+      "fonogramaSensorialUrl": "https://soundcloud.com/projetominucias/minucias7-fonograma-sensorial"
+    },
+    {
+      "id": 8,
+      "title": "MINÚCIAS#8",
+      "imageUrl": "/images/minucia8.png",
+      "description": "Em um cenário que evoca mármore envelhecido, uma massa de laranja queimado surge à esquerda, texturizada como terra árida. À direita, uma sombra disforme em preto carvão se desintegra em partículas escuras, como um resíduo cósmico. Entre essas forças, vestígios de azul-claro persistem.\nA fusão de cores intensas e texturas ásperas revela um choque primordial de elementos, capturando a beleza do caos.",
+      "audioDescriptionUrl": "https://soundcloud.com/projetominucias/minucias8-audiodescricao",
+      "fonogramaSensorialUrl": "https://soundcloud.com/projetominucias/minucias8-fonograma-sensorial"
+    },
+    {
+      "id": 9,
+      "title": "MINÚCIAS#9",
+      "imageUrl": "/images/minucia9.png",
+      "description": "No coração da tela, um incêndio abstrato se espalha. Chamas em um vermelho profundo, salpicadas de laranjas e amarelos, avançam como uma fúria ardente. Entre a explosão de calor, rios de azul e ciano serpenteiam, frios e etéreos, criando uma dança de opostos. A textura, porosa e granular, dá a impressão de que a superfície está em ebulição.\nA composição é um espetáculo de contraste e movimento, onde o fogo e a água se encontram em um abraço caótico e fascinante.",
+      "audioDescriptionUrl": "https://soundcloud.com/projetominucias/minucias9-audiodescricao",
+      "fonogramaSensorialUrl": "https://soundcloud.com/projetominucias/minucias9-fonograma-sensorial"
+    },
+    {
+      "id": 10,
+      "title": "MINÚCIAS#10",
+      "imageUrl": "/images/minucia10.png",
+      "description": "Em um campo caótico de branco e azuis salpicados, que evoca um inverno de gelo e fúria, emerge uma forma sólida e dourada. O formato, que lembra a letra “H” ou uma estrutura arquitetônica, se destaca em relevo granular e arenoso. As bordas são cruas e imperfeitas, como um decalque desgastado pelo tempo.\nA composição cria uma tensão entre a solidez e a ordem da forma dourada e o caos vibrante e abstrato que a cerca, oferecendo um contraste dramático e fascinante.",
+      "audioDescriptionUrl": "https://soundcloud.com/projetominucias/minucias10-audiodescricao",
+      "fonogramaSensorialUrl": "https://soundcloud.com/projetominucias/minucias10-fonograma-sensorial"
+    }
+  ],
+  "pages": {
+    "intro": {
+      "title": "PROJETO MINÚCIAS",
+      "content": "\nUma reflexão sobre o valor estético dos elementos que compõem o cotidiano urbano. A partir de registros fotográficos de superfícies aparentemente insignificantes, a elaboração de um discurso visual que ressignifica as noções de beleza, materialidade e percepção. Ao deslocar o foco para detalhes ignorados — manchas, rachaduras, texturas —, o convite é observar a reavaliar a relação com o espaço urbano e com os elementos da paisagem visual contemporânea.\n\n"
+    },
+    "sobre": {
+      "title": "O PROJETO",
+      "content": "\nO PROJETO MINÚCIAS foi concebido como uma investigação estética sobre o banal, a partir da fotografia digital. Utilizando um dispositivo móvel de entrada — o celular Lenovo Vibe K6 —, Gustavo Machado percorreu ambientes urbanos buscando texturas e marcas em paredes e superfícies. A produção parte de uma lógica documental, mas evolui para a criação artística através de camadas de edição.\n\nAs imagens foram inicialmente tratadas com ferramentas disponíveis em plataformas sociais (Instagram), e posteriormente ampliadas e refinadas com recursos de inteligência artificial e edição via Photoshop. O projeto explora as fronteiras entre fotografia, pintura e colagem digital. As obras finais, impressas em tamanhos A3, A2 e A1, ocupam um espaço entre o experimental e o conceitual, sendo relevantes para debates em artes visuais, estética e percepção urbana.\n\n"
+    },
+    "artista": {
+      "title": "O ARTISTA",
+      "content": "\nGustavo Machado, natural de Pouso Alegre (MG), é um artista interdisciplinar cuja produção transita entre música, literatura, design gráfico e artes visuais. Sua trajetória está marcada por forte envolvimento com coletivos culturais, práticas colaborativas e uma abordagem multilinguagens.\n\nNa fotografia, destaca-se por coleções como Projeto Minúcias, Alimentóxicos e C-idade, que propõem reflexões sobre espaço, cotidiano e subjetividade. Na música, sua atuação inclui lançamentos autorais e colaborações em produções audiovisuais, com circulação nacional e internacional. Como educador, atuou em projetos de formação musical infantil e em ações culturais financiadas por políticas públicas. Sua prática artística evidencia um compromisso com a democratização do acesso à arte e à criação como processo de escuta, observação e transformação.\n\n"
+    },
+    "contato": {
+      "title": "Contato",
+      "content": "\nEntre em contato para mais informações sobre o projeto, aquisição de obras ou colaborações.\n\n"
+    }
+  }
+}

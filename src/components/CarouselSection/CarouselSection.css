@@ -1,0 +1,362 @@
+/* Seção do carrossel profissional - Base */
+.carousel-section-professional {
+  width: 100%;
+  position: relative;
+  background: #000;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Container - Desktop: drag-to-scroll */
+.carousel-sticky-container.desktop-container {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  perspective: 1000px;
+  /* Mostrar scrollbar horizontal no desktop */
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+  /* Cursor para indicar drag */
+  cursor: grab;
+  /* Desabilitar seleção de texto durante drag */
+  user-select: none;
+}
+
+.carousel-sticky-container.desktop-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.carousel-sticky-container.desktop-container::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+
+.carousel-sticky-container.desktop-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+.carousel-sticky-container.desktop-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.carousel-sticky-container.desktop-container:active {
+  cursor: grabbing;
+}
+
+/* Container mobile - Scroll horizontal nativo */
+.carousel-sticky-container.mobile-container {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  perspective: 1000px;
+  /* Scroll suave no mobile */
+  scroll-behavior: smooth;
+  /* Scroll snap para mobile */
+  scroll-snap-type: x mandatory;
+  /* Ocultar scrollbar mas manter funcionalidade */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.carousel-sticky-container.mobile-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Track horizontal - Desktop: obras menores e mais fluidas */
+.carousel-horizontal-track.desktop-track {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  /* Largura mais precisa: apenas o necessário para as obras */
+  width: fit-content;
+  gap: 1rem;
+  padding: 0 2rem;
+  transform: none !important;
+  flex-shrink: 0;
+}
+
+/* Track horizontal - Mobile */
+.carousel-horizontal-track.mobile-track {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  /* Largura total para mobile: 33 obras × largura mobile + gaps */
+  width: calc(33 * (85vw + 1rem));
+  gap: 1rem;
+  padding: 0 7.5vw;
+  transform: none !important;
+}
+
+/* Card individual da obra de arte */
+.carousel-artwork-card {
+  flex-shrink: 0;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform-style: preserve-3d;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  /* Scroll snap para mobile */
+  scroll-snap-align: center;
+}
+
+/* Desktop: Tamanho otimizado das obras - menores e mais fluidas */
+.desktop .carousel-artwork-card {
+  width: 35vw;
+  max-width: 450px;
+  height: 70vh;
+  max-height: 500px;
+}
+
+/* Mobile: Tamanho das obras */
+.mobile .carousel-artwork-card {
+  width: 85vw;
+  max-width: 350px;
+  height: 65vh;
+  max-height: 550px;
+}
+
+/* Container da imagem da obra */
+.artwork-image-container {
+  width: 100%;
+  height: 85%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.7),
+    0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Imagem da obra de arte */
+.artwork-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transform-style: preserve-3d;
+}
+
+/* Efeito 3D otimizado no hover - Desktop */
+.desktop .carousel-artwork-card:hover {
+  transform: translateZ(50px) scale(1.03) !important;
+  z-index: 100 !important;
+}
+
+.desktop .carousel-artwork-card:hover .artwork-image-container {
+  box-shadow: 
+    0 30px 60px rgba(0, 0, 0, 0.8),
+    0 15px 30px rgba(0, 0, 0, 0.6) !important;
+}
+
+.desktop .carousel-artwork-card:hover .artwork-image {
+  transform: scale(1.01);
+}
+
+/* Efeito 3D suave no mobile - Touch friendly */
+.mobile .carousel-artwork-card:active {
+  transform: scale(0.98) !important;
+  transition: transform 0.1s ease;
+}
+
+/* Título da obra */
+.artwork-title {
+  width: 100%;
+  text-align: center;
+  color: white;
+  margin-top: 1rem;
+}
+
+.artwork-title h3 {
+  font-size: clamp(1.2rem, 2.5vw, 2rem);
+  font-weight: 500;
+  margin: 0;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+  opacity: 0.9;
+  transition: all 0.3s ease;
+  line-height: 1;
+  color: white;
+}
+
+.desktop .carousel-artwork-card:hover .artwork-title h3 {
+  opacity: 1;
+  transform: translateY(-5px);
+  text-shadow: 0 6px 12px rgba(0, 0, 0, 0.9);
+}
+
+/* Barra de progresso do scroll - REMOVIDA */
+.scroll-progress-bar {
+  display: none;
+}
+
+/* Modal de tela cheia */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  backdrop-filter: blur(10px);
+}
+
+.modal-content {
+  position: relative;
+  max-width: 95%;
+  max-height: 95%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 50px 100px rgba(0, 0, 0, 0.8);
+}
+
+.modal-close {
+  display: none;
+}
+
+/* Responsividade otimizada */
+@media (max-width: 1024px) {
+  .desktop .carousel-horizontal-track {
+    width: calc(33 * (60vw + 1rem));
+    gap: 1rem;
+    padding: 0 5vw;
+  }
+  
+  .desktop .carousel-artwork-card {
+    width: 60vw;
+    max-width: 500px;
+    height: 65vh;
+    max-height: 450px;
+  }
+  
+  .desktop .carousel-artwork-card:hover {
+    transform: translateZ(40px) scale(1.02) !important;
+  }
+  
+  .artwork-title h3 {
+    font-size: clamp(1.1rem, 2.2vw, 1.8rem);
+  }
+  
+  .scroll-progress-bar {
+    width: 250px;
+    bottom: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Mobile específico */
+  .mobile .carousel-horizontal-track {
+    width: calc(33 * (80vw + 1rem));
+    gap: 1rem;
+    padding: 0 10vw;
+  }
+  
+  .mobile .carousel-artwork-card {
+    width: 80vw;
+    max-width: 320px;
+    height: 60vh;
+    max-height: 500px;
+  }
+  
+  .artwork-title h3 {
+    font-size: clamp(1rem, 2vw, 1.6rem);
+  }
+  
+  .scroll-progress-bar {
+    width: 200px;
+    bottom: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Mobile pequeno */
+  .mobile .carousel-horizontal-track {
+    width: calc(33 * (85vw + 0.5rem));
+    gap: 0.5rem;
+    padding: 0 7.5vw;
+  }
+  
+  .mobile .carousel-artwork-card {
+    width: 85vw;
+    max-width: 300px;
+    height: 55vh;
+    max-height: 450px;
+  }
+  
+  .artwork-title h3 {
+    font-size: clamp(0.9rem, 1.8vw, 1.4rem);
+  }
+  
+  .scroll-progress-bar {
+    width: 180px;
+    bottom: 1.5rem;
+  }
+  
+  .modal-close {
+    top: -2rem;
+    right: -2rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.5rem;
+  }
+}
+
+/* Melhorias específicas para touch devices */
+@media (hover: none) and (pointer: coarse) {
+  /* Touch devices */
+  .carousel-artwork-card {
+    /* Área de toque maior */
+    padding: 0.5rem;
+    margin: -0.5rem;
+  }
+  
+  .scroll-progress-bar {
+    /* Barra mais visível no mobile */
+    opacity: 1;
+  }
+}
+
+/* Otimizações de performance */
+.carousel-artwork-card,
+.artwork-image-container,
+.artwork-image {
+  will-change: transform;
+}
+
+/* Prevenção de seleção durante drag no desktop */
+.desktop .carousel-artwork-card {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+

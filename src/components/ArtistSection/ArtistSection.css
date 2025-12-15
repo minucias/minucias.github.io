@@ -1,0 +1,263 @@
+.artist-section {
+  min-height: 100vh;
+  background-color: #0a0a0a;
+  padding: 120px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.artist-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.artist-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 3rem;
+  text-align: center;
+  letter-spacing: 0.2em;
+  position: relative;
+  text-transform: uppercase; /* Adicionado para caixa alta */
+}
+
+.artist-title::after {
+  content: '';
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, #3a6186, #89253e);
+  animation: widthAnimation 3s ease infinite alternate, gradientAnimation 3s ease infinite;
+}
+
+@keyframes widthAnimation {
+  0% { width: 100px; }
+  100% { width: 200px; }
+}
+
+@keyframes gradientAnimation {
+  0% { background: linear-gradient(90deg, #3a6186, #89253e); }
+  50% { background: linear-gradient(90deg, #89253e, #3a6186); }
+  100% { background: linear-gradient(90deg, #3a6186, #89253e); }
+}
+
+.artist-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+}
+
+.artist-image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.image-frame {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.image-frame::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0) 70%, rgba(0,0,0,0.7) 100%);
+  z-index: 1;
+}
+
+.image-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.image-frame:hover img {
+  transform: scale(1.05);
+}
+
+.artist-name {
+  text-align: center;
+}
+
+.artist-name h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.artist-title-role {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-style: italic;
+}
+
+.artist-bio p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 1.5rem;
+  text-align: justify;
+  text-align-last: left;
+  text-indent: 2em;
+}
+
+.artist-bio strong {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.artist-quote {
+  margin: 2.5rem 0;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-left: 3px solid #3a6186;
+  border-radius: 0 4px 4px 0;
+}
+
+.artist-quote blockquote {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+  font-style: italic;
+  margin-bottom: 1rem;
+  text-align: left;
+  text-indent: 0 !important; /* Garantir que não há recuo */
+}
+
+.artist-quote blockquote p {
+  text-indent: 0 !important; /* Garantir que parágrafos da citação não tenham recuo */
+}
+
+.artist-quote cite {
+  display: block;
+  text-align: right;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.artist-bio h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 2rem 0 1.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+.artist-bio h3::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 70%;
+  height: 2px;
+  background: linear-gradient(90deg, #3a6186, transparent);
+}
+
+.exhibitions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.exhibitions-list li {
+  display: flex;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.exhibitions-list li:last-child {
+  border-bottom: none;
+}
+
+.exhibition-year {
+  flex: 0 0 60px;
+  font-weight: 600;
+  color: #3a6186;
+}
+
+.exhibition-details {
+  flex: 1;
+}
+
+.exhibition-details strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+/* Efeito de gradiente no fundo */
+.artist-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(137, 37, 62, 0.1) 0%, rgba(10, 10, 10, 0.9) 70%);
+  z-index: 1;
+}
+
+.artist-container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .artist-section {
+    padding: 100px 0 60px;
+  }
+  
+  .artist-title {
+    font-size: 2.2rem;
+  }
+  
+  .artist-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .artist-image {
+    margin-bottom: 1rem;
+  }
+  
+  .artist-bio p {
+    font-size: 1rem;
+  }
+  
+  .artist-quote blockquote {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .artist-title {
+    font-size: 1.8rem;
+  }
+  
+  .artist-name h2 {
+    font-size: 1.5rem;
+  }
+  
+  .artist-bio h3 {
+    font-size: 1.3rem;
+  }
+}

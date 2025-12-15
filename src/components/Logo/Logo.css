@@ -1,0 +1,69 @@
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.logo-image {
+  height: auto;
+  transition: all 0.3s ease;
+  display: block;
+  max-width: 100%;
+}
+
+/* Cores */
+.logo-container.light .logo-image {
+  filter: brightness(1);
+}
+
+.logo-container.dark .logo-image {
+  filter: brightness(0.8);
+}
+
+.logo-line {
+  height: 2px;
+  background: linear-gradient(90deg, #3a6186, #89253e);
+  margin-top: 12px;
+  transition: all 0.3s ease;
+}
+
+@keyframes widthAnimation {
+  0% { width: 100px; }
+  100% { width: 200px; }
+}
+
+@keyframes gradientAnimation {
+  0% { background: linear-gradient(90deg, #3a6186, #89253e); }
+  50% { background: linear-gradient(90deg, #89253e, #3a6186); }
+  100% { background: linear-gradient(90deg, #3a6186, #89253e); }
+}
+
+/* Tamanhos */
+.logo-container.small .logo-image {
+  width: 120px;
+}
+
+.logo-container.small .logo-line {
+  width: 120px; /* Mesma largura da logo small */
+}
+
+.logo-container.medium .logo-image {
+  width: 180px;
+}
+
+.logo-container.medium .logo-line {
+  width: 180px; /* Mesma largura da logo medium */
+}
+
+.logo-container.large .logo-image {
+  width: 350px;
+}
+
+.logo-container.large .logo-line {
+  width: 350px; /* Mesma largura da logo large */
+}
+
+/* Animação de hover */
+.logo-container:hover .logo-line {
+  animation: widthAnimation 3s ease infinite alternate, gradientAnimation 3s ease infinite;
+}

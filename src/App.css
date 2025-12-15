@@ -1,0 +1,143 @@
+.app {
+  min-height: 100vh;
+  background-color: #0a0a0a;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.main-content {
+  position: relative;
+}
+
+/* Estilos globais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #0a0a0a;
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #3a6186, #89253e);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #4b7ca5, #a02d4a);
+}
+
+/* Seleção de texto */
+::selection {
+  background: rgba(137, 37, 62, 0.7);
+  color: #ffffff;
+}
+
+/* Animações globais */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Prevenção de download de imagens */
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .app {
+    font-size: 14px;
+  }
+}
+
+
+
+/* Ambient Audio Mute Button */
+.mute-button {
+  position: fixed;
+  bottom: 20px;
+  left: 20px; /* Changed from right */
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 1001; /* Ensure it's above other elements like SideNav */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.mute-button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.mute-icon {
+  width: 20px;
+  height: 20px;
+  position: relative;
+  background-color: #ffffff;
+  clip-path: polygon(0% 35%, 25% 35%, 25% 65%, 0% 65%, 0% 35%, 40% 15%, 40% 85%, 0% 65%); /* Speaker shape */
+  transition: clip-path 0.3s ease;
+}
+
+.mute-button.muted .mute-icon {
+  background-color: #aaa;
+  clip-path: polygon(0% 35%, 25% 35%, 25% 65%, 0% 65%, 0% 35%, 40% 15%, 40% 85%, 0% 65%); /* Speaker shape */
+}
+
+/* Add slash for muted state */
+.mute-button.muted .mute-icon::after {
+  content: '';
+  position: absolute;
+  top: -2px; /* Adjust position */
+  left: 9px; /* Adjust position */
+  width: 2px;
+  height: 24px; /* Adjust length */
+  background-color: #aaa;
+  transform: rotate(45deg);
+  transform-origin: center;
+}
+
+/* Adjust button position on smaller screens if needed */
+@media (max-width: 768px) {
+  .mute-button {
+    bottom: 15px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+  }
+  .mute-icon {
+    width: 18px;
+    height: 18px;
+  }
+  .mute-button.muted .mute-icon::after {
+    height: 20px;
+    left: 8px;
+  }
+}
+
